@@ -8,6 +8,7 @@ authors:
   - ciara-flanagan
   - megan-forbes
   - sayeed-choudhury
+  - stephanie-lieggi
 ---
 # Senior Leadership Keynote
 
