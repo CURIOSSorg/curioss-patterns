@@ -65,11 +65,16 @@ Media coverage often highlights the leadership participation, raising the univer
 
 The presence of a program officer or director from a funding agency is an important draw for university senior leadership.
 
+### Additional learning from University of California, Santa Cruz
+
+Our Chancellor opened a recent event, so it is now on record that the OSPO is critical to UCSC. As event organizers, we are tasked with writing notes for speakers. This allowed us to add crucial information about the value of our OSPO, that we can quote later. 
+
 ## Known Instances
 
 - Carnegie Mellon University OSPO, CMU Libraries, Carnegie Mellon University
 - Johns Hopkins University OSPO, Sheridan Libraries, Johns Hopkins University
 - [GW Open Source Program Office](https://ospo.gwu.edu/), The George Washington University
+- [OSPO UC Santa Cruz](https://ucsc-ospo.github.io/), [UC OSPO Network](https://ucospo.net/), University of California, Santa Cruz
 
 ## References
 
